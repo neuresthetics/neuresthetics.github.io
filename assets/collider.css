@@ -1,0 +1,50 @@
+/* /collider/ story page. Loaded after sublens.css, before nav.css. No storage, no external requests. */
+.theme-collider { --bar: #3b3b3f; --card: #121214; }
+.theme-collider .kicker { color: var(--dim); font-family: system-ui, sans-serif; font-size: .85rem; letter-spacing: .06em; margin: 0 0 .4rem; }
+.theme-collider h1 { margin-top: 0; }
+.theme-collider .lead { font-size: 1.12rem; }
+.theme-collider .hint { color: var(--accent-soft); font-style: italic; margin-bottom: 1rem; }
+.theme-collider .note { color: var(--dim); font-size: .9rem; }
+.reveal-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.reveal-btn, .ack-agree, .ack-cancel { font: 600 .92rem/1.2 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; border-radius: 6px; padding: .55rem .95rem; cursor: pointer; }
+.reveal-btn { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.reveal-btn:hover { background: rgba(222,182,96,.1); }
+.reveal-btn[aria-pressed="true"] { background: var(--accent); color: #111; }
+.reveal-btn:focus-visible, .ack-agree:focus-visible, .ack-cancel:focus-visible { outline: 2px solid var(--accent-soft); outline-offset: 2px; }
+.reveal-state { color: var(--dim); font-family: system-ui, sans-serif; font-size: .85rem; }
+.ack { margin: .9rem 0 0; padding: 1rem 1.1rem; border: 1px solid var(--accent); border-radius: 8px; background: var(--card); }
+.ack:focus { outline: none; }
+.ack-title { margin: 0 0 .4rem; font: 600 .8rem/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.ack p { margin-top: 0; }
+.ack-actions { display: flex; gap: .6rem; flex-wrap: wrap; }
+.ack-agree { background: var(--accent); color: #111; border: 1px solid var(--accent); }
+.ack-cancel { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+/* Tier 1: removed text, shown as blocks */
+.scrub { color: var(--ink); letter-spacing: -.02em; white-space: nowrap; user-select: none; }
+/* Tier 2: hyperbole, colored to match its own background until selected or revealed */
+.hyper { background: var(--bar); color: var(--bar); border-radius: 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.hyper::selection, .hyper *::selection { background: var(--accent-soft); color: #111; }
+body.revealed .hyper { background: rgba(222,182,96,.14); color: var(--ink); }
+/* X citations: hidden until revealed */
+.xsrc { display: none !important; }
+body.revealed .xsrc { display: inline !important; }
+body.revealed .xmark { display: none; }
+.xmark { color: var(--dim); font-style: italic; }
+/* Story */
+.story { list-style: none; margin: 2rem 0 0; padding: 0 0 0 1.1rem; border-left: 1px solid var(--line); }
+.card { position: relative; margin: 0 0 1.6rem; padding: 1rem 1.15rem .4rem; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+.card::before { content: ""; position: absolute; left: calc(-1.1rem - 5px); top: 1.35rem; width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+.card .when { margin: 0; font: .8rem/1.4 system-ui, sans-serif; letter-spacing: .06em; color: var(--accent); text-transform: uppercase; }
+.card h2 { margin: .15rem 0 .6rem; font-size: 1.25rem; line-height: 1.3; }
+.card p { margin: 0 0 .7rem; }
+.card blockquote { margin: 0 0 .8rem; padding: .1rem 0 .1rem .9rem; border-left: 2px solid var(--accent); color: var(--ink); font-style: italic; }
+.photo { margin: 0 0 .8rem; }
+.photo img { display: block; width: 100%; height: auto; max-height: 300px; object-fit: cover; object-position: center; border-radius: 6px; border: 1px solid var(--line); }
+.photo.tall img { object-position: top; }
+.photo figcaption { color: var(--dim); font-size: .82rem; margin-top: .35rem; }
+.src { list-style: none; margin: 0 0 .7rem; padding: 0; display: flex; flex-wrap: wrap; gap: .2rem 1rem; font: .85rem/1.5 system-ui, sans-serif; }
+.src li { margin: 0; }
+.subnote { margin: .2rem 0 .8rem; padding: .7rem .9rem .1rem; border: 1px dashed var(--line); border-radius: 6px; font-size: .95rem; }
+.sn-label { font: 600 .75rem/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin-bottom: .3rem !important; }
+.closing { margin-top: 2rem; color: var(--dim); }
+@media (max-width: 40rem) { .story { padding-left: .8rem; } .card::before { left: calc(-.8rem - 5px); } .card { padding: .85rem .9rem .3rem; } }
