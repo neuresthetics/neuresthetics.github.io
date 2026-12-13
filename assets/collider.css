@@ -54,3 +54,7 @@ body.revealed .xmark { display: none; }
 .ba-item img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
 .ba-item figcaption { color: var(--dim); font-size: .82rem; margin-top: .35rem; }
 @media (max-width: 40rem) { .ba { grid-template-columns: 1fr; } }
+/* Closing block: matches the entry paragraph (.lead), set off by a subtle top border */
+.closing-block { margin-top: 2.25rem; padding-top: 1.75rem; border-top: 1px solid var(--line); }
+.closing-block h2 { margin: 0 0 .6rem; font-size: 1.35rem; line-height: 1.3; color: var(--accent-soft); }
+.closing-block .lead { margin: 0; }
