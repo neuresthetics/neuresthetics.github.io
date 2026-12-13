@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Grokipedia Audit · Jason Burns · Neuresthetics</title>
-<meta name="description" content="Checks Grokipedia articles against the sources they cite, one claim at a time, with the evidence kept next to every finding. Current results: a circumcision fallacy_catalog benchmark run and a Spinoza citation audit, plus circumcision idea_detection dry runs.">
+<meta name="description" content="Checks Grokipedia articles against the sources they cite, one claim at a time, with the evidence kept next to every finding. Current results: a circumcision fallacy_catalog benchmark run and a Spinoza citation audit (pass 2, 2026-12-12), plus circumcision idea_detection dry runs.">
 <meta name="author" content="Jason Burns">
 <meta name="theme-color" content="#0b0b0c">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://neuresthetics.github.io/grokipedia/">
 <meta property="og:title" content="Grokipedia Audit · Neuresthetics">
-<meta property="og:description" content="Checks Grokipedia articles against the sources they cite, one claim at a time, with the evidence kept next to every finding. Current results: a circumcision fallacy_catalog benchmark run and a Spinoza citation audit, plus circumcision idea_detection dry runs.">
+<meta property="og:description" content="Checks Grokipedia articles against the sources they cite, one claim at a time, with the evidence kept next to every finding. Current results: a circumcision fallacy_catalog benchmark run and a Spinoza citation audit (pass 2, 2026-12-12), plus circumcision idea_detection dry runs.">
 <meta property="og:image" content="https://neuresthetics.github.io/assets/img/N.jpg">
 <meta property="og:image:alt" content="Neuresthetics logo">
 <meta name="twitter:card" content="summary">
@@ -77,9 +77,10 @@
       </li>
       <li>
         <h3>Spinoza: citation audit</h3>
-        <span class="count">run 2026-10-15 · 401 sentences</span>
+        <span class="count">pass 2 2026-12-12 · pass 1 2026-10-15 · 401 sentences</span>
         <p>Each sentence of the Baruch Spinoza article was checked against the source its footnote links, and claims about the <em>Ethics</em> against Spinoza's text. A footnote numbering shift means only 30 of 401 sentences are supported by the source they actually link; with the shift undone, 135 are.</p>
-        <p><a href="https://github.com/neuresthetics/grokipedia_audit/blob/main/topics/spinoza/articles/baruch-spinoza/analyses/2026-10-15/README.md">Run README</a> · <a href="https://github.com/neuresthetics/grokipedia_audit/blob/main/topics/spinoza/README.md#update-2026-10-15">Topic summary</a></p>
+        <p><strong>Pass 2 (2026-12-12):</strong> the live page has since fixed the footnote shift (0 miscited, down from 94). Working as-linked counts are 143 supported, 125 partly supported and 37 unsupported, mostly carried forward from pass 1 with 14 rows re-read. Named content errors remain, such as the 2 + 2 = 4 example and the 1678 papal condemnation. A fallacy_catalog idea_detection scan found 27 leads; on a manual read none is a reasoning fault. All flags are leads to check, not verdicts.</p>
+        <p><a href="https://github.com/neuresthetics/grokipedia_audit/blob/main/topics/spinoza/articles/baruch-spinoza/analyses/2026-12-12/README.md">Pass 2 README</a> · <a href="https://github.com/neuresthetics/grokipedia_audit/blob/main/topics/spinoza/articles/baruch-spinoza/analyses/2026-10-15/README.md">Pass 1 README</a> · <a href="https://github.com/neuresthetics/grokipedia_audit/blob/main/topics/spinoza/README.md#update-2026-10-15">Topic summary</a></p>
         <img src="https://raw.githubusercontent.com/neuresthetics/grokipedia_audit/main/docs/img/spinoza/2026-10-15/headline_content_vs_citations.png" alt="Bar chart: the same 401 sentences judged as linked and with the footnote shift undone" loading="lazy" style="max-width:100%;height:auto">
       </li>
     </ul>
