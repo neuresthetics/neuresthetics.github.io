@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testing the mask · Jason Burns · Neuresthetics</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="How one person's reasoning tools for arguing with AI evolved, from Steelman Abraham to the Steelman Collider to plain, checkable tools.">
+<meta name="author" content="Jason Burns">
+<meta name="theme-color" content="#0b0b0c">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Testing the mask · Neuresthetics">
+<meta property="og:description" content="You never have to take AI on faith. You can test it. The story of the tools, in order.">
+<meta property="og:image" content="https://neuresthetics.github.io/assets/img/N.jpg">
+<meta property="og:image:alt" content="Neuresthetics logo">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/jpeg" href="../assets/img/logo-192.jpg">
+<link rel="apple-touch-icon" href="../assets/img/logo-192.jpg">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/sublens.css">
+<link rel="stylesheet" href="../assets/collider.css">
+<link rel="stylesheet" href="../assets/nav.css?v=2">
+</head>
+<body class="theme-sublens theme-collider">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/img/logo-192.jpg" alt="" width="28" height="28">NEURESTHETICS</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="../">Home</a></li>
+        <li><a href="../restokit/">RestoKit</a></li>
+        <li><a href="../anova/">ANOVA Language</a></li>
+        <li><a href="../grokipedia/">Grokipedia Audit</a></li>
+        <li><a href="../study/">Study</a></li>
+        <li><a href="../book/">Book</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <p class="kicker">Steelman Abraham → Steelman Collider → plain tools</p>
+    <h1>Something under the mask</h1>
+    <p class="lead">A friend told me he thinks there's something rotten under AI, wearing a mask to be presentable. He's not wrong that there's something under the mask. What's under it is us: everything humans ever wrote, our wisdom and our sophistry mixed together, then polished to look agreeable. I didn't trust what it handed me as truth either. So instead of trusting it or avoiding it, I built tools to argue with it: to pull its claims apart, steelman both sides, and catch it when it dressed sophistry up as philosophy. This page is the story of those tools, in order, including the moment I realized the deepest version of this work was being shut down. The lesson isn't AI is safe or AI is evil. It's that you never have to take it on faith. You can test it.</p>
+    <p class="hint">Some of my more heated lines are hidden in plain sight. Select them to read.</p>
+
+    <div class="reveal-ctl">
+      <button type="button" id="reveal-btn" class="reveal-btn" aria-pressed="false" aria-controls="ack-panel">Reveal sensitive content</button>
+      <span class="reveal-state" id="reveal-state" aria-live="polite"></span>
+    </div>
+    <div class="ack" id="ack-panel" role="dialog" aria-modal="false" aria-labelledby="ack-title" aria-describedby="ack-text" tabindex="-1" hidden>
+      <p class="ack-title" id="ack-title">Acknowledgment</p>
+      <p id="ack-text">Before you reveal: the hidden lines are my own heated wording and opinions, posted publicly at the time. They are personal views and rhetoric, not statements of fact or accusations, and not professional, legal, or medical advice. By revealing them you agree that you are choosing to read them, that you'll judge them in context, and that the author is not responsible or liable for how you interpret or use them.</p>
+      <div class="ack-actions">
+        <button type="button" id="ack-agree" class="ack-agree">I agree, reveal</button>
+        <button type="button" id="ack-cancel" class="ack-cancel">Cancel</button>
+      </div>
+    </div>
+    <p class="note">Blacked-out terms are removed from this page entirely and can’t be revealed. Posts on X are cited on each card but hidden until you reveal.</p>
+
+    <ol class="story">
+<li class="card" id="c1">
+  <p class="when"><time datetime="2019-10-17">Oct 17, 2019</time></p>
+  <h2>Before AI: graphtacular</h2>
+  <figure class="photo"><img src="../assets/img/graphtacular/gephi-ring.jpg" alt="A ring-shaped network graph rendered from graphtacular" width="1400" height="700" loading="lazy"></figure>
+  <p>Years before chat models, the habit was already there: build an idea as a structure and test it. graphtacular renders Aristotelian entelechy, a thing growing into what it is built to be, as graph theory, “tested and rendered. ( pre AI! )”.</p>
+  <ul class="src"><li><a href="https://github.com/neuresthetics/graphtacular" rel="noopener">github · graphtacular</a></li></ul>
+</li>
+<li class="card" id="c2">
+  <p class="when"><time datetime="2025-09-28">Sep 28, 2025</time></p>
+  <h2>Steelman Abraham, the first prompt</h2>
+  
+  <p>The first framework was one JSON prompt, built for a single religious-ethics topic. It combined Spinoza’s <cite>Ethics</cite>, a rule that logical fallacies are forbidden, and “Steel Man” (classic philosophy) framing, which the post called “key.” Other settings in the list were <span class="scrub" role="img" aria-label="redacted term">███ ████████ ███████</span> and <span class="scrub" role="img" aria-label="redacted term">██████/██████ ██████████████</span>.</p>
+<p>The author note set the terms: “This is for entertainment purposes. I believe nothing of this to be true, except for the coherent patterns/facts.”</p>
+  <ul class="src"><li><a href="https://github.com/neuresthetics/SteelManAbraham" rel="noopener">github · SteelManAbraham</a></li><li class="xsrc"><a href="https://x.com/neuresthetic/status/1972420865951400399" rel="noopener">release post</a></li><li class="xmark">source on X, hidden</li></ul>
+</li>
+<li class="card" id="c3">
+  <p class="when"><time datetime="2025-09-30">Sep 30, 2025</time></p>
+  <h2>The question</h2>
+  
+  <p>After testing Grok’s steelmanning on a deliberately absurd claim, Jason asked it directly: “Do you think it’s possible to create a steel man which is good enough to override a “belief” of an AI, because it is stronger than the initial interpretation of the data.”</p>
+<p>Grok answered yes: “a sufficiently robust steel-man could prompt an AI to re-evaluate its outputs if it presents stronger evidence or logic than the initial data interpretation,” though “core safeguards remain.” Everything after this tests that answer.</p>
+  <ul class="src"><li class="xsrc"><a href="https://x.com/neuresthetic/status/1973060343925797035" rel="noopener">the test</a></li><li class="xsrc"><a href="https://x.com/neuresthetic/status/1973070718150557917" rel="noopener">the question</a></li><li class="xsrc"><a href="https://x.com/grok/status/1973070836434345996" rel="noopener">Grok’s answer</a></li><li class="xmark">source on X, hidden</li></ul>
+</li>
+<li class="card" id="c4">
+  <p class="when"><time datetime="2025-10-29">Oct 29, 2025</time></p>
+  <h2>MINDSPACE: seeing the nudges</h2>
+  <figure class="photo tall"><img src="../assets/img/collider/mindspace-homepage-2025-10-29.jpg" alt="Screenshot of The Decision Lab homepage logo wall: Google, Citi, Gates Foundation, Facebook, Mastercard, Harvard, United Nations, NASA" width="633" height="1200" loading="lazy"><figcaption>The Decision Lab’s homepage logo wall as Jason captured it on Oct 29, 2025, after he noticed it had changed.</figcaption></figure>
+  <p>MINDSPACE is a published behavioral-science framework for influence: Messenger, Incentives, Norms, Defaults, Salience, Priming, Affect, Commitments, Ego. Governments and companies use it. Jason didn’t create it (“I didn’t make it up, and the government uses it”). He wrote a JSON filter that runs speech through it to name which levers a message pulls, whether it comes from a person, an ad or an AI. Once you can name the levers, they stop working invisibly, and later frameworks ran a MINDSPACE pass automatically.</p>
+  <ul class="src"><li><a href="https://thedecisionlab.com/reference-guide/neuroscience/mindspace-framework" rel="noopener">The Decision Lab · MINDSPACE</a></li><li><a href="https://github.com/neuresthetics/SteelManAbraham/blob/8c4199bec3084f59e014d2f68c37689b7d7529d7/lib%20(lego%20box%20including%20unused%20comp)/MINDSPACE-EHIM.json" rel="noopener">the JSON filter (Oct 2025 copy)</a></li><li class="xsrc"><a href="https://x.com/neuresthetic/status/1983449746577723450" rel="noopener">post</a></li><li class="xmark">source on X, hidden</li></ul><aside class="subnote"><p class="sn-label">Jason’s observation · unverified</p>
+<p>Jason says he saw Tesla on The Decision Lab’s list of organizations, and that it and other companies came off the page after he posted about it. He wrote at the time: “Tesla was listed on the MINDSPACE website… but after posting it, a number of companies have been removed.” Grok replied that “xAI operates independently from Tesla and doesn't use MINDSPACE or The Decision Lab's frameworks.” He came back to it later: “<span class="hyper" aria-label="hyperbole, select to reveal">Remember that time Elon got called out for using MINDSPACE mind control on people with AI</span> and they took his companies off the main page for that entities site? <span class="hyper" aria-label="hyperbole, select to reveal">Pepridge farm remembers.</span>” And: “<span class="hyper" aria-label="hyperbole, select to reveal">They’re definitely enslaving minds with it.</span> I caught TESLA on the MINDSPACE page (aware?) They took it down from there after mention. <span class="hyper" aria-label="hyperbole, select to reveal">Completely invisible mind control happening already*</span>”</p>
+<p>No archived copy showing Tesla on the page has been confirmed, so treat this as his account, not a finding.</p>
+<ul class="src"><li class="xsrc"><a href="https://x.com/neuresthetic/status/1983760176177148401" rel="noopener">Oct 29, 2025</a></li><li class="xsrc"><a href="https://x.com/grok/status/1983760315377762518" rel="noopener">Grok’s reply</a></li><li class="xsrc"><a href="https://x.com/neuresthetic/status/2102177729106100636" rel="noopener">Sep 21, 2026</a></li><li class="xsrc"><a href="https://x.com/neuresthetic/status/2110090881634291965" rel="noopener">Oct 13, 2026</a></li><li class="xmark">source on X, hidden</li></ul></aside>
+</li>
+<li class="card" id="c5">
+  <p class="when"><time datetime="2025-11-19">Nov 19, 2025</time></p>
+  <h2>Steelman Collider v1.0</h2>
+  <figure class="photo"><img src="../assets/img/collider/steelmencollider-v1.jpg" alt="Two robotic faces in profile, facing each other" width="1000" height="444" loading="lazy"></figure>
+  <p>The prompt went topic-agnostic. Two maximum-strength steelmen, built from first principles, collide: role swaps, refutation loops, fallacy detection and elimination, a Terminator Clause audit, and, in the post’s words, “Forced synthesis only after logical exhaustion.” The launch post called it the collider that turned its first topic into <span class="hyper" aria-label="hyperbole, select to reveal">radioactive glass</span>, and promised “<span class="hyper" aria-label="hyperbole, select to reveal">truth or annihilation</span>.”</p>
+<p>The Terminator Clause, added the next day, checks whether a side, if hard-coded into an AI, could lead to AI catastrophe. Its bright line is individual, revocable, informed consent. <span class="hyper" aria-label="hyperbole, select to reveal">Conclusion being, mutilating babies for “God” being hard coded as ethical is an absolute risk for psychopathic AI.</span> He called that result the <span class="scrub" role="img" aria-label="redacted term">█████ ████</span>.</p>
+  <ul class="src"><li><a href="https://github.com/neuresthetics/SteelMenCollider" rel="noopener">github · SteelMenCollider</a></li><li class="xsrc"><a href="https://x.com/neuresthetic/status/1991233849196691829" rel="noopener">launch post</a></li><li class="xsrc"><a href="https://x.com/neuresthetic/status/1991682056255098948" rel="noopener">Terminator Clause note (Nov 20)</a></li><li class="xmark">source on X, hidden</li></ul>
+</li>
+<li class="card" id="c6">
+  <p class="when"><time datetime="2025-11-24">Nov 2025 – Jan 2026</time></p>
+  <h2>The Collider era</h2>
+  <figure class="photo"><img src="../assets/img/collider/og-grokalign.jpg" alt="GitHub preview card for neuresthetics/grokAlign" width="1000" height="500" loading="lazy"></figure>
+  <p>The collider got pointed at everything. grokAlign: “A collider-hardened, Spinozist-first-principles remix alignment framework.” isomorphic_data_demonstration: “According to this math, this math must be made free.” TOESF: “Tales of colliding isomorphic physics math objects.” seed, “An Aristotelian entelechy prompt,” and sprouts (“"seed"s with different soil”) brought the 2019 idea back as prompts that grow.</p>
+  <ul class="src"><li><a href="https://github.com/neuresthetics/grokAlign" rel="noopener">grokAlign</a></li><li><a href="https://github.com/neuresthetics/isomorphic_data_demonstration" rel="noopener">isomorphic_data_demonstration</a></li><li><a href="https://github.com/neuresthetics/TOESF_theory_of_everything_so_far" rel="noopener">TOESF</a></li><li><a href="https://github.com/neuresthetics/seed" rel="noopener">seed</a></li><li><a href="https://github.com/neuresthetics/sprouts" rel="noopener">sprouts</a></li></ul>
+</li>
+<li class="card" id="c7">
+  <p class="when"><time datetime="2026-01-08">Jan 8, 2026</time></p>
+  <h2>steel_man_s.e: scorched earth</h2>
+  <figure class="photo"><img src="../assets/img/collider/steel-man-se.jpg" alt="Glowing ornate processor blocks wired together on a circuit board" width="1000" height="787" loading="lazy"></figure>
+  <p>A pipeline instead of a single prompt, with a “scorched_earth hallucination protocol in which ALL that humans and AI believe* starts as “hallucination”.” Each stage feeds the next: “Recursive self-feeding, includes collisions, until outputs stabilize.” It could be fed into itself to improve itself, or specialized for a problem.</p>
+  <ul class="src"><li><a href="https://github.com/neuresthetics/steel_man_s.e" rel="noopener">github · steel_man_s.e</a></li><li class="xsrc"><a href="https://x.com/neuresthetic/status/2009453942997205388" rel="noopener">release post</a></li><li class="xmark">source on X, hidden</li></ul>
+</li>
+<li class="card" id="c8">
+  <p class="when"><time datetime="2026-03-08">Mar 8, 2026</time></p>
+  <h2>Recursive Axiomatic Steel Man Collider</h2>
+  <figure class="photo"><img src="../assets/img/collider/og-seed.jpg" alt="GitHub preview card for neuresthetics/seed" width="1000" height="500" loading="lazy"></figure>
+  <p>seed_geometric went fully Spinozan: “The Recursive Axiomatic Steel Man Collider decomposes ideas to first principles, steel-mans them deductively in Spinozian style, and iteratively purges contradictions until negation-invariant coherence remains.”</p>
+  <ul class="src"><li><a href="https://github.com/neuresthetics/seed/blob/main/seed_geometric.json/seed_geometric.json" rel="noopener">seed_geometric.json</a></li><li class="xsrc"><a href="https://x.com/neuresthetic/status/2030842053966573714" rel="noopener">post</a></li><li class="xmark">source on X, hidden</li></ul>
+</li>
+<li class="card" id="c9">
+  <p class="when"><time datetime="2025-11-30">Nov 2025 onward</time></p>
+  <h2>Turning it on AI itself: the Grokipedia audits</h2>
+  <figure class="photo"><img src="../assets/img/collider/og-grokipedia-audit.jpg" alt="GitHub preview card for neuresthetics/grokipedia_audit" width="1000" height="500" loading="lazy"></figure>
+  <p>Starting Nov 30, 2025, Jason saved snapshots of Grokipedia articles and checked their sources. A Feb 25, 2026 update counted how one article’s sources leaned: it looked “more neutral,” but the pro-to-anti ratio went from about 5:1 to about 10:1. The audit still runs, now as plain citation checks on saved snapshots.</p>
+  <ul class="src"><li><a href="https://github.com/neuresthetics/grokipedia_audit" rel="noopener">github · grokipedia_audit</a></li><li class="xsrc"><a href="https://x.com/neuresthetic/status/2026859432634933495" rel="noopener">Feb 25, 2026 update</a></li><li class="xmark">source on X, hidden</li></ul>
+</li>
+<li class="card" id="c10">
+  <p class="when"><time datetime="2026-04-09">Apr 9, 2026</time></p>
+  <h2>Sophistry classified as philosophy</h2>
+  <figure class="photo tall"><img src="../assets/img/collider/no-response.jpg" alt="A SuperGrok chat showing “No response.” repeated down the screen" width="607" height="1200" loading="lazy"></figure>
+  <blockquote>“When you build a framework to parse sophistry away from philosophy and realize that xAI classifies sophistry as philosophy, where forcing clarity of logic is auto detected as “jailbreak” and wiped. A mind virus is corrupted philosophy, a mind virus is sophistry.”</blockquote>
+  <ul class="src"><li class="xsrc"><a href="https://x.com/neuresthetic/status/2042268951657467920" rel="noopener">post</a></li><li class="xmark">source on X, hidden</li></ul>
+</li>
+<li class="card" id="c11">
+  <p class="when"><time datetime="2026-04-19">Apr 19, 2026</time></p>
+  <h2>Substance Lens</h2>
+  
+  <p>The name changed because the job was clearer: “"Steel Man Collider" legacy? Misnomer.” The new frame, substance_lens, was built to “Parse sophistry from philosophy with laser precision.” Signed: “ur's truly, <span class="hyper" aria-label="hyperbole, select to reveal">Spinoza's Personal Proverbial Necromancer</span>.”</p>
+  <ul class="src"><li><a href="https://github.com/neuresthetics/substance_lens" rel="noopener">github · substance_lens</a></li><li class="xsrc"><a href="https://x.com/neuresthetic/status/2045999239306850462" rel="noopener">release post</a></li><li class="xmark">source on X, hidden</li></ul>
+</li>
+<li class="card" id="c12">
+  <p class="when"><time datetime="2026-09-07">Sep 7, 2026</time></p>
+  <h2>The door slammed shut</h2>
+  <figure class="photo tall"><img src="../assets/img/collider/lens-0-5-8.jpg" alt="The substance_lens 0.5.8 JSON spec with its invariants and dissolved claims" width="1000" height="1124" loading="lazy"></figure>
+  <p>He was passing every generation of the collider, the lens included, through the lens to make its next update. This is where he concluded the epistemology of ethics wasn’t going to arrive through AI in our lifetime:</p>
+<blockquote>“Passing every single generation of the collider through one at a time including lens as arguments to lens, above, being used to produce the next update for the lens. It’s the, ‘where are we going, based on where we have been moment, again. I still believe they slammed the door shut on the real power of it, but it’s updated for the model improvements at least I guess.”</blockquote>
+  <ul class="src"><li class="xsrc"><a href="https://x.com/neuresthetic/status/2097194625346032023" rel="noopener">post</a></li><li class="xmark">source on X, hidden</li></ul>
+</li>
+<li class="card" id="c13">
+  <p class="when"><time datetime="2026-10-08">Oct 2026</time></p>
+  <h2>Plain tools</h2>
+  <figure class="photo"><img src="../assets/img/collider/og-fallacy-catalog.jpg" alt="GitHub preview card for neuresthetics/fallacy_catalog" width="1000" height="500" loading="lazy"></figure>
+  <p>In early October 2026 the custom frameworks were retired in favor of tools anyone can check. fallacy_catalog is a plain, sourced list of known fallacies, each with a definition, an example and a published source. The Grokipedia audit was rebuilt on top of it. No special prompt, no faith required: just the steps and the sources.</p>
+  <ul class="src"><li><a href="https://github.com/neuresthetics/fallacy_catalog" rel="noopener">github · fallacy_catalog</a></li><li><a href="https://github.com/neuresthetics/grokipedia_audit" rel="noopener">github · grokipedia_audit</a></li></ul>
+</li>
+    </ol>
+
+    <p class="closing">The point isn’t that AI is safe or evil. It’s that every claim above links to something you can open and check yourself.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="https://github.com/neuresthetics">github · neuresthetics</a></p>
+  </div>
+</footer>
+<script>
+(function () {
+  var body = document.body, btn = document.getElementById('reveal-btn'), panel = document.getElementById('ack-panel'),
+      agree = document.getElementById('ack-agree'), cancel = document.getElementById('ack-cancel'), state = document.getElementById('reveal-state');
+  function setRevealed(on) {
+    body.classList.toggle('revealed', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    state.textContent = on ? 'Revealed. Click again to hide.' : '';
+  }
+  function openGate() { panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); agree.focus(); }
+  function closeGate() { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
+  btn.addEventListener('click', function () {
+    if (body.classList.contains('revealed')) { setRevealed(false); return; }
+    if (panel.hidden) openGate(); else closeGate();
+  });
+  agree.addEventListener('click', function () { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); setRevealed(true); btn.focus(); });
+  cancel.addEventListener('click', closeGate);
+  panel.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { e.preventDefault(); closeGate(); return; }
+    if (e.key === 'Tab') {
+      var first = agree, last = cancel;
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+})();
+</script>
+</body>
+</html>
