@@ -48,3 +48,9 @@ body.revealed .xmark { display: none; }
 .sn-label { font: 600 .75rem/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin-bottom: .3rem !important; }
 .closing { margin-top: 2rem; color: var(--dim); }
 @media (max-width: 40rem) { .story { padding-left: .8rem; } .card::before { left: calc(-.8rem - 5px); } .card { padding: .85rem .9rem .3rem; } }
+/* MINDSPACE before/after pair */
+.ba { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin: 0 0 .8rem; }
+.ba-item { margin: 0; }
+.ba-item img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
+.ba-item figcaption { color: var(--dim); font-size: .82rem; margin-top: .35rem; }
+@media (max-width: 40rem) { .ba { grid-template-columns: 1fr; } }
